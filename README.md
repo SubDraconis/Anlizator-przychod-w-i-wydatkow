@@ -1,0 +1,1 @@
+# Anlizator przychodów i wydatkow
